@@ -2,6 +2,7 @@
 	Sinistra: immagine (se c'è), tonda [se tasto, va a destra]
 	Due righe: quella sopra text_large e in grassetto, quella sotto "default" (text_medium), tra le due righe 0dp di margine
 	A destra numero di punti (text_extra_large) con scritto sotto "punti" (text_medium)
+	Margine tra testo a sx e numero di punti a dx: 8dp
 	Margini sx/dx: 16dp
 	Margini sopra/sotto: 12dp
 ## Element detail
