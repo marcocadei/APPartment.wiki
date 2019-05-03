@@ -19,6 +19,7 @@
 	I bottoni sono bottoni, e li mettiamo uno sopra l'altro
 ## Crea nuovo elemento
 	Floating per la creazione con la spunta
+	Margini del FAB a dx e in basso: 16dp
 	Margini sx/dx: 16dp
 	Margini sopra/sotto: 16dp
 	Margini tra un campo e l'altro: 4dp sia sopra che sotto
