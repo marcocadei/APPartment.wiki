@@ -6,19 +6,19 @@
       - $member1Id
       - ....  
 - members
-      - $memberId
-      - name
-      - password
-      - age
-      - gender
-      - image
-      - points
-      - role
-      - completed-task = [numero, da aggiornare "a mano" ogni volta]
-      - (come completed-task per altri aggregati...)
-      - achievements
-        - $achievementId1: true
-        - $achievementId2: true  
+    - $memberId
+    - name
+    - password
+    - age
+    - gender
+    - image
+    - points
+    - role
+    - completed-task = [numero, da aggiornare "a mano" ogni volta]
+    - (come completed-task per altri aggregati...)
+    - achievements
+      - $achievementId1: true
+      - $achievementId2: true  
 - achievements
   - $achievementId
     - name
