@@ -6,7 +6,7 @@
     - members
       - $member1Id
       - ....  
-- members
+- users
     - $memberId
       - name
       - password
