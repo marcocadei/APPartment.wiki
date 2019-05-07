@@ -3,3 +3,6 @@ da salvare nell'Activity CHIAMATA con nome "`EXTRA_NOMEDELLACHIAVE`" (per es: `E
 
 Valori usati per gli Intent (se serve recuperarlo nel chiamato per qualche motivo):  
 da salvare nell'Activity CHIAMANTE con nome che dipende da cos'è il valore passato (per es: `ACTIVITY_NAME`)
+
+Nomi dei campi del db:  
+da salvare nella classe utilizzata apposta per le info di firebase (TBA)
