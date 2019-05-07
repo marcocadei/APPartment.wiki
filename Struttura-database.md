@@ -2,6 +2,7 @@
   - $homeId
     - name
     - password
+    - conversion-factor = [#punti per €]
     - members
       - $member1Id
       - ....  
@@ -49,8 +50,6 @@
     - description
     - points
     - reservation = $memberId/name oppure null
-
-- conversion-factor = [#punti per €]
 
 - posts
   - $homeId
