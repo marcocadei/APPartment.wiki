@@ -8,6 +8,7 @@
       - ....  
 - users
     - $memberId
+      - email
       - name
       - password
       - age
