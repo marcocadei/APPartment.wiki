@@ -1,26 +1,36 @@
 - homes
-  - $homeId
+  - $homeName
     - name
     - password
     - conversion-factor = [#punti per €]
-    - members
-      - $member1Id
-      - ....  
+
+- families (home-users)
+  - $homeName1
+    - $uid1 (Oggetto "Member" -->)
+      - nickname = $nickname1
+      - points = [#punti]
+      - (tutti gli altri dati dell'utente "casa-dependent"...)
+      - completed-tasks = [numero, da aggiornare "a mano" ogni volta]
+      - (come completed-tasks per altri aggregati...)
+      - achievements
+        - $achievementId1: true
+        - $achievementId2: true
+
+- user-homes
+  - $uid1 (Oggetto "UserHome" -->)
+    - $homename1
+      - homeName = $homeName1
+      - role = [ruolo di $uid1 nella casa $homeName1]
+
 - users
-    - $memberId
-      - email
-      - name
-      - password
+    - $uid
+      - email (presa da Auth)
+      - password (presa da Auth)
       - age
       - gender
       - image
-      - points
-      - role
-      - completed-task = [numero, da aggiornare "a mano" ogni volta]
-      - (come completed-task per altri aggregati...)
-      - achievements
-        - $achievementId1: true
-        - $achievementId2: true  
+      - (tutti gli altri dati dell'utente "casa-independent"...)
+
 - achievements
   - $achievementId
     - name
@@ -29,31 +39,34 @@
     - (condition_to_unlock?)
 
 - uncompleted-tasks
-  - $taskId
-    - name
-    - description
-    - points
-    - deadline
-    - assigned-user = $memberId/name oppure null
-    - marked-as-completed = true / false
+  - $homeName1
+    - $taskId
+      - name
+      - description
+      - points
+      - deadline
+      - assigned-user = $memberId/name oppure null
+      - marked-as-completed = true / false
     
 - completed-tasks
-  - $taskId
-    - name
-    - description
-    - points
-    - deadline
-    - assigned-user = $memberId/name (qui è impossibile che sia null)
+  - $homeName1
+    - $taskId
+      - name
+      - description
+      - points
+      - deadline
+      - assigned-user = $memberId/name (qui è impossibile che sia null)
 
 - rewards
-  - $rewardId
-    - name
-    - description
-    - points
-    - reservation = $memberId/name oppure null
+  - $homeName1
+    - $rewardId
+      - name
+      - description
+      - points
+      - reservation = $memberId/name oppure null
 
 - posts
-  - $homeId
+  - $homeName1
     - $audioPostId
       - filename (completo dalla root dello storage o parziale relativo alla cartella con $familyId?)
       - timestamp
