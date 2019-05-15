@@ -4,7 +4,7 @@
     - password
     - conversion-factor = [#punti per €]
 
-- families (home-users)
+- home-users
   - $homeName1
     - $uid1 (Oggetto "Member" -->)
       - nickname = $nickname1
