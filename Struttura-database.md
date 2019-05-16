@@ -69,10 +69,16 @@
   - $homeName1
     - $taskId
       - name
-      - description
-      - points
+      - last-description
+      - last-points
       - last-completion-date
-      - assigned-user = $memberId/name (qui è impossibile che sia null)
+
+- completions
+  - $homename1
+    - $taskId (stesso di completed-task)
+      - user = $username
+      - points = [# punti ottenuti]
+      - timestamp = [timestamp del momento del completamento]
 
 - rewards
   - $homeName1
