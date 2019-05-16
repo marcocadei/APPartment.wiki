@@ -82,15 +82,18 @@
 - posts
   - $homeName1
     - $audioPostId
-      - filename (completo dalla root dello storage o parziale relativo alla cartella con $familyId?)
+      - type = [AUDIO_POST]
+      - content (completo dalla root dello storage o parziale relativo alla cartella con $familyId?)
       - timestamp
       - author = $memberId/name
     - $imagePostId
-      - filename (come sopra)
+      - type = [IMAGE_POST]
+      - content (come sopra)
       - timestamp
       - author = $memberId/name
     - $textPostId
-      - message
+      - type = [TEXT_POST]
+      - content (qui non è un filename ma proprio il messaggio di testo)
       - timestamp
       - author = $memberId/name (Nota: implica che ogni volta che un membro cambia nome bisogna aggiornare "a mano" tutti i "record" in cui compariva il nome vecchio)
 
