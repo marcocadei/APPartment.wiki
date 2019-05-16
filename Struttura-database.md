@@ -18,10 +18,13 @@
       - audio-posts = [numero]
       - image-posts = [numero]
       - rejected-tasks = [numero]
-      - changed-gender = [numero]
-      - changed-name = [numero]
-      - role-upgrade = [numero]
-      - birthday = [numero]
+      - changed-gender = [boolean]
+      - changed-name = [boolean]
+      - role-upgrade = [boolean]
+      - birthday = [boolean]
+      - zero-points = [boolean]
+      - special-name = [boolean]
+      - special-points = [boolean]
       - unlocked-achievements = [numero]
       - achievements
         - $achievementId1: true
