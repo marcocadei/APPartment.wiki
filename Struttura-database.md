@@ -2,41 +2,55 @@
   - $homeName
     - name
     - password
+    - members = [# di membri]
     - conversion-factor = [#punti per €]
 
 - home-users
   - $homeName1
-    - $uid1 (Oggetto "Member" -->)
+    - $uid1
       - nickname = $nickname1
       - points = [#punti]
-      - (tutti gli altri dati dell'utente "casa-dependent"...)
+      - role = [ruolo di $uid1 nella casa $homeName1]
       - completed-tasks = [numero, da aggiornare "a mano" ogni volta]
-      - (come completed-tasks per altri aggregati...)
+      - claimed-rewards = [numero]
+      - earned-money = [numero]
+      - text-posts = [numero]
+      - audio-posts = [numero]
+      - image-posts = [numero]
+      - rejected-tasks = [numero]
+      - changed-gender = [numero]
+      - changed-name = [numero]
+      - role-upgrade = [numero]
+      - birthday = [numero]
+      - unlocked-achievements = [numero]
       - achievements
         - $achievementId1: true
         - $achievementId2: true
 
 - user-homes
-  - $uid1 (Oggetto "UserHome" -->)
+  - $uid1
     - $homename1
       - homeName = $homeName1
       - role = [ruolo di $uid1 nella casa $homeName1]
+      - members = [# membri della casa]
 
 - users
     - $uid
       - email (presa da Auth)
       - password (presa da Auth)
-      - age
+      - name
+      - birthdate
       - gender
       - image
-      - (tutti gli altri dati dell'utente "casa-independent"...)
 
 - achievements
   - $achievementId
     - name
     - description
     - image
-    - (condition_to_unlock?)
+    - unlock-attribute = [nome del campo del db di home-users usato per il confronto]
+    - unlock-operator = [operatore per il confronto (stringa, ad es. ">=")]
+    - unlock-value = [valore predefinito da usare per il confronto]
 
 - uncompleted-tasks
   - $homeName1
@@ -44,7 +58,7 @@
       - name
       - description
       - points
-      - deadline
+      - creation-date
       - assigned-user = $memberId/name oppure null
       - marked-as-completed = true / false
     
@@ -54,7 +68,7 @@
       - name
       - description
       - points
-      - deadline
+      - last-completion-date
       - assigned-user = $memberId/name (qui è impossibile che sia null)
 
 - rewards
