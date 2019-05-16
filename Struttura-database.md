@@ -10,6 +10,7 @@
     - $uid1
       - nickname = $nickname1
       - points = [#punti]
+      - total-earned-points = [#punti totali dal day one]
       - role = [ruolo di $uid1 nella casa $homeName1]
       - completed-tasks = [numero, da aggiornare "a mano" ogni volta]
       - claimed-rewards = [numero]
@@ -18,17 +19,16 @@
       - audio-posts = [numero]
       - image-posts = [numero]
       - rejected-tasks = [numero]
-      - changed-gender = [boolean]
-      - changed-name = [boolean]
-      - role-upgrade = [boolean]
-      - birthday = [boolean]
-      - zero-points = [boolean]
-      - special-name = [boolean]
-      - special-points = [boolean]
       - unlocked-achievements = [numero]
-      - achievements
-        - $achievementId1: true
-        - $achievementId2: true
+
+- user-achievements
+  - $homename1
+    - $uid1
+      - $achievementId1
+        - name
+        - description
+        - image
+      - $achievementId2: true
 
 - user-homes
   - $uid1
