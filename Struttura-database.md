@@ -86,7 +86,8 @@
       - name
       - description
       - points
-      - reservation = $memberId/name oppure null
+      - reservation-id = $memberId oppure null
+      - reservation-name = $memberName oppure null
 
 - posts
   - $homeName1
