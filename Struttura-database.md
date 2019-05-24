@@ -35,7 +35,6 @@
     - $homename1
       - homeName = $homeName1
       - role = [ruolo di $uid1 nella casa $homeName1]
-      - members = [# membri della casa]
 
 - users
     - $uid
